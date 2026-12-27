@@ -14,15 +14,32 @@ A Neuron for a CNN take inn a x input features,
 
 import numpy as np
 import math # For activation function decision 
+from enum import Enum
 
 
 
-class SNeuron:
+def relu(z):
+    return max(0, z)
 
-    def __init__(self, Weights, Bias, Activation): # initialize / constructor 
-        self.Weight = Weights
+def sigmoid(z):
+    return 1 / (1 + math.exp(-z))
+
+def tanh(z):
+    z = (math.exp(z) - math.exp(-z)) / (math.exp(z) + math.exp(-z))
+    return z 
+
+
+
+
+class Neuron:
+    def __init__(self, Num_Weights, Bias, Activation=relu): # initialize / constructor 
+        self.Weights = np.random.uniform(-1, 1, Num_Weights)
         self.Bias = Bias
-        self.Activation = Activation 
+        self.Activation = Activation
 
+    def forward(self, Input_Vector):
+        z = np.dot(self.Weights, Input_Vector) + self.Bias
+        z = self.Activation(z) # currently Uses Relu 
+        return z 
 
 
