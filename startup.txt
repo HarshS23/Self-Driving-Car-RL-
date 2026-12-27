@@ -1,0 +1,10 @@
+Creating the enviroment: 
+    python3 -m venv [Name of venv]
+
+Starting up the enviroment:
+    source car-env/bin/activate
+
+Stopping the enviroment: 
+    deactivate 
+    
+
