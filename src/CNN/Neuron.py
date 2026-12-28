@@ -14,7 +14,7 @@ A Neuron for a CNN take inn a x input features,
 
 import numpy as np
 import math # For activation function decision 
-from enum import Enum
+
 
 
 
