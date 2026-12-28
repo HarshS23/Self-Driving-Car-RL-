@@ -6,5 +6,19 @@ Starting up the enviroment:
 
 Stopping the enviroment: 
     deactivate 
-    
 
+#############################################
+        MetaDrive simulation commands
+#############################################
+Drive in generated senario: 
+    python -m metadrive.examples.drive_in_single_agent_env
+Drive in safety senario: 
+    python -m metadrive.examples.drive_in_safe_metadrive_env
+Drive amoung many cars: 
+    python -m metadrive.examples.drive_in_multi_agent_env --env roundabout
+Drive in real recording:
+    python -m metadrive.examples.drive_in_real_env
+
+--env:      This is what controls the enviroment 
+    It accepts roundabout (the default), intersection, tollgate, bottleneck, parkinglot and pgma. 
+    pgma is a map that MetaDrive generates from blocks

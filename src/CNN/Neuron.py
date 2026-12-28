@@ -30,10 +30,10 @@ def tanh(z):
 
 
 
-
 class Neuron:
-    def __init__(self, Num_Weights, Bias, Activation=relu): # initialize / constructor 
-        self.Weights = np.random.uniform(-1, 1, Num_Weights)
+
+    def __init__(self, Num_Inputs, Bias=0, Activation=relu): # initialize / constructor 
+        self.Weights = np.random.uniform(-1, 1, Num_Inputs)
         self.Bias = Bias
         self.Activation = Activation
 
