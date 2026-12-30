@@ -20,6 +20,5 @@ class Network:
         Output = Input_Vector
         for i in range(len(self.array) - 1):
             Output = self.network[i].forward(Output)
-
         return Output
             
