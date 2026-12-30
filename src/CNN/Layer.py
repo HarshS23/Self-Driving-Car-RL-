@@ -19,3 +19,7 @@ class Layer:
         for i in range(self.Num_Neuron):
             output_vector.append(self.hidden_layer[i].forward(Input_Vector))
         return output_vector
+
+#Test 
+def main():
+    layer = Layer(5,3)
